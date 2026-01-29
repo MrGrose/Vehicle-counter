@@ -2,7 +2,7 @@
 name = "test"
 version = "0.1.0"
 description = ""
-authors = ["Роман Грачев <sifosha2010@yandex.ru>"]
+authors = [""]
 readme = "README.md"
 
 [tool.poetry.dependencies]
